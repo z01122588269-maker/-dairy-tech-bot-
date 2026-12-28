@@ -5,10 +5,7 @@ TOKEN = os.environ["BOT_TOKEN"]
 API = f"https://api.telegram.org/bot{TOKEN}/"
 TIME_LIMIT = 120
 
-QUESTIONS = [
-]
-
-state = {}
+from questions import QUESTIONS
 
 def api(method, **kw):
     data = urllib.parse.urlencode(kw).encode()
